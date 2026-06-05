@@ -1,0 +1,4 @@
+# Local config if any
+# config/database.php
+.DS_Store
+Thumbs.db
